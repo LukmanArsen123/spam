@@ -1,0 +1,17 @@
+Spam Classification Experiment Results
+Dataset path: data\spam.csv
+Dataset size: 5572
+
+Label distribution:
+label
+ham     4825
+spam     747
+
+Baseline (NB) accuracy: 0.9695
+Improved (LR) accuracy: 0.9883
+
+Optimization changes (Baseline -> Improved):
+TF-IDF unigrams -> TF-IDF (1,2) n-grams
+sublinear_tf=True
+LogisticRegression with class_weight='balanced'
+C=2.0 (regularization strength)
